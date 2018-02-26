@@ -1,3 +1,6 @@
+https://source.android.com/setup/code-style#treat-acronyms-as-words
+
+
 # Apexコード簡略化
 ## クエリ
 ### SOQL for Loop
