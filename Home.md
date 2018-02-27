@@ -1,6 +1,17 @@
 https://source.android.com/setup/code-style#treat-acronyms-as-words
 
 
+
+・不適切な例外ハンドリング
+　catchした例外を飲み込んで、固定メッセージをsystem.debugで出しているだけのものがあった。
+
+　→ system.debugには、固定メッセージの他に、e.getStacktraceString()でも出力し、デバッグ効率を上げる。
+
+
+
+
+
+
 # Apexコード簡略化
 ## クエリ
 ### SOQL for Loop
